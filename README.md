@@ -1,0 +1,2 @@
+# tradingalgo
+self explanatory
